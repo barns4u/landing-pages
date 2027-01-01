@@ -28,6 +28,18 @@
   footer { background: #1c1917; color: #a8a29e; text-align: center; padding: 2rem 0; }
   footer a { color: #fbbf24; }
   @media (max-width: 640px) { .hero h1 { font-size: 2.1rem; } nav { display: none; } }
+
+  .supply { background: #f4efe8; padding: 4rem 0; }
+  .supply h2 { text-align: center; font-size: clamp(1.8rem, 4vw, 2.2rem); line-height: 1.25; margin-bottom: 0.8rem; }
+  .supply-intro { text-align: center; max-width: 760px; margin: 0 auto 2rem; }
+  .supply .grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); }
+  .supply .card h3 { color: #92400e; }
+  .supply-note { max-width: 760px; margin: 1.5rem auto 0; text-align: center; font-size: 0.95rem; color: #44403c; }
+  .supply-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 1.5rem; }
+  .hero .supply-link { display: inline-block; padding: 0.9rem 1.4rem; border: 2px solid white; border-radius: 8px; font-weight: 600; color: white; text-decoration: none; margin: 0.5rem 0 0 0.5rem; }
+  .hero .supply-link:hover, .hero .supply-link:focus-visible { background: white; color: #1c1917; }
+  .supply a:focus-visible { outline: 3px solid #1c1917; outline-offset: 4px; }
+  @media (max-width: 640px) { .hero .supply-link { margin: 0.75rem 0 0; } .supply { padding: 3rem 0; } }
 </style>
 </head>
 <body>
@@ -37,6 +49,7 @@
     <a href="sentry-barndo-landing.html" class="sentry-link"><img src="sentry-logo.jpg" alt="SENTRY"> Built by SENTRY</a>
     <nav>
       <a href="#services">Services</a>
+      <a href="#building-supply">Building Supply</a>
       <a href="tel:4232990031">Call</a>
     </nav>
   </div>
@@ -47,6 +60,7 @@
     <h1>Country Craft Barndominiums</h1>
     <p>Premium barndominiums tailored to your vision. Built strong, finished right, and designed around how you actually live.</p>
     <a href="tel:4232990031" class="btn">Call or Text: (423) 299-0031</a>
+    <a class="supply-link" href="#building-supply">Lighting &amp; HVAC Quotes</a>
   </div>
 </section>
 
@@ -67,6 +81,33 @@
         <p>From plans to keys. We handle the process so you get a finished build without the usual headaches.</p>
       </div>
     </div>
+  </div>
+</section>
+
+
+<section class="supply" id="building-supply" aria-labelledby="supply-title">
+  <div class="container">
+    <h2 id="supply-title">Lighting, Fans & Heating/Cooling for Your Barndominium</h2>
+    <p class="supply-intro">Choose the finishes and equipment that make your barndominium feel like home. Request an itemized quote for a single room, a shop or a complete build package.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>LED Lighting</h3>
+        <p>Request pricing for Amico slim LED wafer lights, including 4-inch 800-lumen and 6-inch 1050-lumen options, or comparable new fixtures suited to your project.</p>
+      </div>
+      <div class="card">
+        <h3>Ceiling &amp; Exhaust Fans</h3>
+        <p>Explore ceiling fans for living spaces and shops, plus bathroom exhaust and other ventilation options. Tell us the size and intended use.</p>
+      </div>
+      <div class="card">
+        <h3>MRCOOL Heating &amp; Cooling</h3>
+        <p>Request a quote for new MRCOOL mini-split and heat pump equipment. We can discuss equipment options, accessories and the requirements for your project.</p>
+      </div>
+    </div>
+    <div class="supply-actions">
+      <a class="btn" href="mailto:projects@sentrydevelopmentgroup.com?subject=Country%20Craft%20building%20supply%20quote&amp;body=Hello%2C%0A%0APlease%20contact%20me%20about%20a%20supply%20quote.%0A%0AProject%20location%3A%0ALighting%20size%20and%20quantity%3A%0ACeiling%20or%20exhaust%20fans%3A%0AMRCOOL%20equipment%20%2F%20project%20type%3A%0ASupply%20only%20or%20project%20installation%20inquiry%3A%0APreferred%20contact%3A%0A">Request a Country Craft Supply Quote</a>
+      <a class="btn" href="tel:4232990031">Call (423) 299-0031</a>
+    </div>
+    <p class="supply-note"><strong>New products only.</strong> Quotes are based on confirmed models, quantities, availability, delivery, and applicable manufacturer warranty terms. Installation is quoted separately when requested. No purchase is required to inquire.</p>
   </div>
 </section>
 
